@@ -1,7 +1,7 @@
 {
   "primaryColor": "#C084FC",
   "backgroundColor": "#FFF5F9",
-  "borderRadius": 32,
+  "borderRadius": 21,
   "shadowStrength": 3,
   "fontFamily": "Noto Sans SC",
   "uiStyle": "liquid-glass",
@@ -9,6 +9,6 @@
   "taNickname": "",
   "githubRepo": "foot",
   "githubOwner": "JiuR999",
-  "lastSyncAt": null,
-  "aiModel": "glm-4.7-flash"
+  "aiModel": "glm-4.7-flash",
+  "lastSyncAt": null
 }
