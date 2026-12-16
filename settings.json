@@ -4,11 +4,11 @@
   "borderRadius": 15,
   "shadowStrength": 3,
   "fontFamily": "Noto Sans SC",
-  "uiStyle": "puppy",
+  "uiStyle": "liquid-glass",
   "myNickname": "",
   "taNickname": "",
   "githubRepo": "foot",
   "githubOwner": "JiuR999",
-  "aiModel": "glm-4.7-flash",
-  "lastSyncAt": null
+  "lastSyncAt": null,
+  "aiModel": "glm-4.7-flash"
 }
