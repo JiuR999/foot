@@ -4,7 +4,7 @@
   "borderRadius": 15,
   "shadowStrength": 3,
   "fontFamily": "Noto Sans SC",
-  "uiStyle": "liquid-glass",
+  "uiStyle": "flat",
   "myNickname": "",
   "taNickname": "",
   "githubRepo": "foot",
