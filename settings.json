@@ -4,11 +4,21 @@
   "borderRadius": 14,
   "shadowStrength": 1,
   "fontFamily": "Noto Sans SC",
-  "uiStyle": "puppy",
+  "uiStyle": "flat",
   "myNickname": "",
   "taNickname": "",
   "githubRepo": "foot",
   "githubOwner": "JiuR999",
   "aiModel": "glm-4.7-flash",
-  "lastSyncAt": null
+  "lastSyncAt": null,
+  "puppies": {
+    "milk": {
+      "name": "奶糕",
+      "outfit": "plain"
+    },
+    "toast": {
+      "name": "吐司",
+      "outfit": "plain"
+    }
+  }
 }
