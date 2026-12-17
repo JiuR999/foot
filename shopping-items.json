@@ -14,7 +14,7 @@
     "ingredientName": "青椒",
     "totalAmount": "6",
     "unit": "个",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "mwokbpfsb9owe94h",
       "mwoprokzu8naiea8"
