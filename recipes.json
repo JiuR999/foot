@@ -1030,55 +1030,6 @@
     ]
   },
   {
-    "id": "recipe-18",
-    "name": "鸡蛋羹",
-    "category": "汤",
-    "description": "蛋液过筛后小火蒸，表面平整，舀起来像嫩豆腐。生抽和香油顺着勺子淋上一圈。",
-    "coverImage": "/images/supper-v1/recipe-18.webp",
-    "cookingSteps": "1. 鸡蛋打散，加蛋液体积 1.5 倍的温水搅匀。\n2. 过筛倒入浅碗，撇掉气泡，盖一只耐热盘。\n3. 水开后中小火蒸约 10 分钟，焖 2 分钟，确认中心完全凝固熟透。\n4. 淋生抽和香油，撒葱花。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 1,
-    "tags": [
-      "汤",
-      "快手",
-      "营养"
-    ],
-    "createdBy": "me",
-    "createdAt": "2024-11-18T08:00:00.000Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": true,
-    "liked": true,
-    "likeCount": 6,
-    "cookCount": 22,
-    "ingredients": [
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-49",
-        "name": "香油",
-        "amount": "少许",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-19",
-        "name": "葱",
-        "amount": "1",
-        "unit": "根"
-      }
-    ]
-  },
-  {
     "id": "recipe-19",
     "name": "酸辣土豆丝",
     "category": "素菜",
