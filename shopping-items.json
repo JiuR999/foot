@@ -4,7 +4,7 @@
     "ingredientName": "猪肉",
     "totalAmount": "250",
     "unit": "g",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "mwokbpfsb9owe94h"
     ]
@@ -14,7 +14,7 @@
     "ingredientName": "青椒",
     "totalAmount": "6",
     "unit": "个",
-    "checked": true,
+    "checked": false,
     "orderIds": [
       "mwokbpfsb9owe94h",
       "mwoprokzu8naiea8"
