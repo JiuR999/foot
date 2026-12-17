@@ -1,14 +1,14 @@
 {
   "primaryColor": "#F9A8D4",
   "backgroundColor": "#FFF5F9",
-  "borderRadius": 22,
+  "borderRadius": 16,
   "shadowStrength": 1,
   "fontFamily": "Noto Sans SC",
-  "uiStyle": "liquid-glass",
+  "uiStyle": "puppy",
   "myNickname": "",
   "taNickname": "",
   "githubRepo": "foot",
   "githubOwner": "JiuR999",
   "aiModel": "glm-4.7-flash",
-  "lastSyncAt": null
+  "lastSyncAt": "2026-12-17T14:30:01.631Z"
 }
