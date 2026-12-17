@@ -1,7 +1,7 @@
 {
   "primaryColor": "#FB7185",
   "backgroundColor": "#FFF5F9",
-  "borderRadius": 15,
+  "borderRadius": 2,
   "shadowStrength": 3,
   "fontFamily": "Noto Sans SC",
   "uiStyle": "liquid-glass",
