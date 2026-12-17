@@ -3,7 +3,7 @@
   "backgroundColor": "#FFF5F9",
   "borderRadius": 16,
   "shadowStrength": 1,
-  "fontFamily": "\"Noto Serif SC\", serif",
+  "fontFamily": "system-ui, -apple-system, sans-serif",
   "uiStyle": "liquid-glass",
   "myNickname": "",
   "taNickname": "",
