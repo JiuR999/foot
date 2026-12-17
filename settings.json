@@ -1,24 +1,14 @@
 {
-  "primaryColor": "#60A5FA",
+  "primaryColor": "#F9A8D4",
   "backgroundColor": "#FFF5F9",
   "borderRadius": 16,
   "shadowStrength": 1,
-  "fontFamily": "system-ui, -apple-system, sans-serif",
+  "fontFamily": "Noto Sans SC",
   "uiStyle": "puppy",
   "myNickname": "",
   "taNickname": "",
   "githubRepo": "foot",
   "githubOwner": "JiuR999",
   "aiModel": "glm-4.7-flash",
-  "lastSyncAt": "2026-12-17T14:30:01.631Z",
-  "puppies": {
-    "milk": {
-      "name": "奶糕",
-      "outfit": "plain"
-    },
-    "toast": {
-      "name": "吐司",
-      "outfit": "plain"
-    }
-  }
+  "lastSyncAt": null
 }
