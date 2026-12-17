@@ -122,6 +122,79 @@
     ]
   },
   {
+    "id": "recipe-3",
+    "name": "红烧肉",
+    "category": "家常菜",
+    "description": "五花肉切成方块，慢慢煸出多余油脂。冰糖和酱油收出红亮的薄汁，肉皮软糯，瘦肉也不柴。",
+    "coverImage": "/images/supper-v1/recipe-3.webp",
+    "cookingSteps": "1. 五花肉切 3 厘米见方，冷水加料酒焯出浮沫，捞出沥干。\n2. 肉块煸至出油后盛出，留少量底油，小火炒化冰糖至浅琥珀色。\n3. 倒回肉块翻匀，放姜、八角、桂皮、生抽和老抽，加热水没过。\n4. 盖盖小火炖约 50 分钟至肉皮软糯，捞出香料，大火收汁。",
+    "cookingTime": 75,
+    "difficulty": "medium",
+    "servings": 3,
+    "tags": [
+      "经典",
+      "下饭",
+      "硬菜"
+    ],
+    "createdBy": "me",
+    "createdAt": "2024-11-03T09:00:00.000Z",
+    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "favorited": true,
+    "liked": true,
+    "likeCount": 8,
+    "cookCount": 15,
+    "ingredients": [
+      {
+        "ingredientId": "ing-12",
+        "name": "五花肉",
+        "amount": "500",
+        "unit": "g"
+      },
+      {
+        "ingredientId": "ing-13",
+        "name": "冰糖",
+        "amount": "30",
+        "unit": "g"
+      },
+      {
+        "ingredientId": "ing-3",
+        "name": "生抽",
+        "amount": "2",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-4",
+        "name": "老抽",
+        "amount": "1",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-6",
+        "name": "料酒",
+        "amount": "2",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-5",
+        "name": "姜",
+        "amount": "5",
+        "unit": "片"
+      },
+      {
+        "ingredientId": "ing-11",
+        "name": "八角",
+        "amount": "2",
+        "unit": "个"
+      },
+      {
+        "ingredientId": "ing-14",
+        "name": "桂皮",
+        "amount": "1",
+        "unit": "小段"
+      }
+    ]
+  },
+  {
     "id": "recipe-4",
     "name": "宫保鸡丁",
     "category": "家常菜",
@@ -270,6 +343,73 @@
         "name": "豆瓣酱",
         "amount": "1",
         "unit": "勺"
+      }
+    ]
+  },
+  {
+    "id": "recipe-6",
+    "name": "麻婆豆腐",
+    "category": "家常菜",
+    "description": "豆瓣酱和肉末炒出红油，嫩豆腐小火煨到入味，花椒粉留到起锅才撒。",
+    "coverImage": "/images/supper-v1/recipe-6.webp",
+    "cookingSteps": "1. 豆腐切小方块，淡盐水中煮 2 分钟，沥干。\n2. 炒熟肉末，小火炒香豆瓣酱、姜蒜末和辣椒粉。\n3. 倒入半碗水煮开，下豆腐，轻晃锅子让汤汁裹匀。\n4. 小火煨 4 分钟，略收汤汁，撒花椒粉。",
+    "cookingTime": 15,
+    "difficulty": "easy",
+    "servings": 2,
+    "tags": [
+      "川菜",
+      "下饭",
+      "快手"
+    ],
+    "createdBy": "me",
+    "createdAt": "2024-11-06T12:00:00.000Z",
+    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "favorited": true,
+    "liked": true,
+    "likeCount": 9,
+    "cookCount": 18,
+    "ingredients": [
+      {
+        "ingredientId": "ing-30",
+        "name": "嫩豆腐",
+        "amount": "1",
+        "unit": "块"
+      },
+      {
+        "ingredientId": "ing-31",
+        "name": "猪肉末",
+        "amount": "100",
+        "unit": "g"
+      },
+      {
+        "ingredientId": "ing-29",
+        "name": "豆瓣酱",
+        "amount": "1",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-32",
+        "name": "花椒粉",
+        "amount": "适量",
+        "unit": ""
+      },
+      {
+        "ingredientId": "ing-33",
+        "name": "辣椒粉",
+        "amount": "1",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-20",
+        "name": "蒜",
+        "amount": "3",
+        "unit": "瓣"
+      },
+      {
+        "ingredientId": "ing-5",
+        "name": "姜",
+        "amount": "2",
+        "unit": "片"
       }
     ]
   },
@@ -890,6 +1030,55 @@
     ]
   },
   {
+    "id": "recipe-18",
+    "name": "鸡蛋羹",
+    "category": "汤",
+    "description": "蛋液过筛后小火蒸，表面平整，舀起来像嫩豆腐。生抽和香油顺着勺子淋上一圈。",
+    "coverImage": "/images/supper-v1/recipe-18.webp",
+    "cookingSteps": "1. 鸡蛋打散，加蛋液体积 1.5 倍的温水搅匀。\n2. 过筛倒入浅碗，撇掉气泡，盖一只耐热盘。\n3. 水开后中小火蒸约 10 分钟，焖 2 分钟，确认中心完全凝固熟透。\n4. 淋生抽和香油，撒葱花。",
+    "cookingTime": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "tags": [
+      "汤",
+      "快手",
+      "营养"
+    ],
+    "createdBy": "me",
+    "createdAt": "2024-11-18T08:00:00.000Z",
+    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "favorited": true,
+    "liked": true,
+    "likeCount": 6,
+    "cookCount": 22,
+    "ingredients": [
+      {
+        "ingredientId": "ing-34",
+        "name": "鸡蛋",
+        "amount": "2",
+        "unit": "个"
+      },
+      {
+        "ingredientId": "ing-49",
+        "name": "香油",
+        "amount": "少许",
+        "unit": ""
+      },
+      {
+        "ingredientId": "ing-3",
+        "name": "生抽",
+        "amount": "1",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-19",
+        "name": "葱",
+        "amount": "1",
+        "unit": "根"
+      }
+    ]
+  },
+  {
     "id": "recipe-19",
     "name": "酸辣土豆丝",
     "category": "素菜",
@@ -1189,6 +1378,67 @@
     ]
   },
   {
+    "id": "recipe-24",
+    "name": "红烧豆腐",
+    "category": "素菜",
+    "description": "老豆腐两面煎到金黄，再用酱汁小火烧。边角微韧，咬开里面还是嫩的。",
+    "coverImage": "/images/supper-v1/recipe-24.webp",
+    "cookingSteps": "1. 豆腐切厚片，厨房纸吸干表面水分。\n2. 平底锅放油，中火把两面煎至金黄。\n3. 生抽、老抽、蚝油、糖加半碗水搅匀，沿锅边淋入。\n4. 小火焖约 4 分钟，开盖收汁，撒葱花。",
+    "cookingTime": 15,
+    "difficulty": "easy",
+    "servings": 2,
+    "tags": [
+      "素菜",
+      "下饭",
+      "快手"
+    ],
+    "createdBy": "me",
+    "createdAt": "2024-11-24T09:00:00.000Z",
+    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "favorited": false,
+    "liked": true,
+    "likeCount": 5,
+    "cookCount": 13,
+    "ingredients": [
+      {
+        "ingredientId": "ing-56",
+        "name": "老豆腐",
+        "amount": "1",
+        "unit": "块"
+      },
+      {
+        "ingredientId": "ing-3",
+        "name": "生抽",
+        "amount": "2",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-4",
+        "name": "老抽",
+        "amount": "半",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-41",
+        "name": "蚝油",
+        "amount": "1",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-22",
+        "name": "糖",
+        "amount": "半",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-19",
+        "name": "葱",
+        "amount": "1",
+        "unit": "根"
+      }
+    ]
+  },
+  {
     "id": "recipe-25",
     "name": "木须肉",
     "category": "家常菜",
@@ -1318,6 +1568,61 @@
         "ingredientId": "ing-7",
         "name": "白芝麻",
         "amount": "适量",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "id": "recipe-27",
+    "name": "香菇油菜",
+    "category": "素菜",
+    "description": "油菜整齐围一圈，中心盛满酱香菇片。吃的时候让菜梗蘸一点盘底的鲜汁。",
+    "coverImage": "/images/supper-v1/recipe-27.webp",
+    "cookingSteps": "1. 油菜对半剖开，洗净根部泥沙，香菇切片。\n2. 沸水先烫菜梗再浸入叶片，焯熟沥干摆盘。\n3. 少油把香菇煎出香味，加蚝油、生抽、糖和小半碗水。\n4. 煮至香菇熟透、汁水浓缩，连汁一起盛在油菜中央。",
+    "cookingTime": 10,
+    "difficulty": "easy",
+    "servings": 2,
+    "tags": [
+      "素菜",
+      "健康",
+      "清淡"
+    ],
+    "createdBy": "ta",
+    "createdAt": "2024-11-27T09:00:00.000Z",
+    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "favorited": false,
+    "liked": true,
+    "likeCount": 3,
+    "cookCount": 7,
+    "ingredients": [
+      {
+        "ingredientId": "ing-58",
+        "name": "油菜",
+        "amount": "300",
+        "unit": "g"
+      },
+      {
+        "ingredientId": "ing-59",
+        "name": "香菇",
+        "amount": "6",
+        "unit": "朵"
+      },
+      {
+        "ingredientId": "ing-41",
+        "name": "蚝油",
+        "amount": "1",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-3",
+        "name": "生抽",
+        "amount": "1",
+        "unit": "勺"
+      },
+      {
+        "ingredientId": "ing-22",
+        "name": "糖",
+        "amount": "少许",
         "unit": ""
       }
     ]
@@ -1490,2816 +1795,6 @@
         "name": "葱",
         "amount": "1",
         "unit": "根"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qii8y5jvkiy",
-    "name": "牛筋丸",
-    "category": "小吃",
-    "description": "牛筋丸划十字再下锅，受热后绽开小口，刚好接住孜然、黑胡椒和一点生抽。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qii8y5jvkiy.webp",
-    "cookingSteps": "1. 牛筋丸按包装要求解冻，顶部浅浅划十字，别切断。\n2. 水开后放入丸子，按包装标注的时间煮至中心熟透，捞出擦干。\n3. 平底锅薄抹油，中小火滚动煎到表面金黄。\n4. 淋生抽，撒孜然和黑胡椒，快速翻匀，最后加葱花。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "小吃",
-      "快手菜",
-      "Q弹"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxydt4ees5d5i",
-        "name": "牛筋丸",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncxydubu1kem6o",
-        "name": "黑胡椒",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncxydv1lujw12f",
-        "name": "孜然粉",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qimcqaf99br",
-    "name": "干锅",
-    "category": "家常菜",
-    "description": "五花肉先煸出油，再用它煎土豆片和藕片。花菜的小花头最会吸豆瓣酱，锅底干香不积汤。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qimcqaf99br.webp",
-    "cookingSteps": "1. 五花肉切薄片，土豆和莲藕切片，花菜掰小朵，姜蒜切片。\n2. 花菜和藕片分别焯至刚熟，沥干。土豆片用少量油煎到金黄熟透，盛出。\n3. 五花肉小火煸熟出油，放姜蒜、干辣椒和豆瓣酱炒出红油。\n4. 倒入三样蔬菜，中大火不断翻炒，炒到酱料裹匀、水汽收干。",
-    "cookingTime": 35,
-    "difficulty": "medium",
-    "servings": 3,
-    "tags": [
-      "干锅",
-      "香辣",
-      "下饭菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-12",
-        "name": "五花肉",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-39",
-        "name": "土豆",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxydwy2ggcd5u",
-        "name": "花菜",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukaqysbmcyjg",
-        "name": "莲藕",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-17",
-        "name": "干辣椒",
-        "amount": "5",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-29",
-        "name": "豆瓣酱",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukanvptd8qh8",
-        "name": "姜蒜",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qip8cgwkfaw",
-    "name": "醪糟汤圆",
-    "category": "甜品",
-    "description": "糯米汤圆软软糯糯，醪糟的米粒和细蛋花浮在甜汤里。醪糟最后放，米香更明显。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qip8cgwkfaw.webp",
-    "cookingSteps": "1. 500 毫升水煮开，速冻汤圆直接下锅，用勺背轻推防粘。\n2. 转中火保持微沸，按包装时间煮至汤圆浮起且内馅热透。\n3. 放醪糟轻轻拨散，尝味后酌情加糖。\n4. 汤重新微滚时淋打散的鸡蛋，蛋花凝固熟透就关火。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "甜品",
-      "汤圆",
-      "暖胃"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxydw24b6vr0k",
-        "name": "速冻汤圆",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxydx4o01g6zy",
-        "name": "醪糟",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukawy3etaqo8",
-        "name": "白糖",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxydxmla3x4jc",
-        "name": "清水",
-        "amount": "500",
-        "unit": "ml"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qis6tk20r0b",
-    "name": "炒猪肝",
-    "category": "家常菜",
-    "description": "猪肝切成厚薄一致的薄片，搭配微甜的洋葱和青椒。先炒配菜再炒肝片，配菜能保留脆口。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qis6tk20r0b.webp",
-    "cookingSteps": "1. 青椒和洋葱切片，姜蒜切末。另用生肉砧板将猪肝切成约 2 至 3 毫米的薄片。\n2. 猪肝加料酒、生抽、淀粉拌匀。热锅放油，把洋葱和青椒炒至断生，盛出。\n3. 锅中补油，炒香姜蒜，肝片分批摊开，持续加热并翻炒至少 5 分钟，较厚的适当延长，确保中心熟透。\n4. 倒回青椒和洋葱，加少许盐翻匀，用干净的盘子盛出。",
-    "cookingTime": 25,
-    "difficulty": "medium",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "补铁",
-      "下饭菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxydycufee5c8",
-        "name": "猪肝",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxydzcxp9qqo2",
-        "name": "洋葱",
-        "amount": "半",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncukanvptd8qh8",
-        "name": "姜蒜",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qix9qfazu79",
-    "name": "辣椒炒鸡蛋",
-    "category": "家常菜",
-    "description": "青辣椒先干煸到表面有焦斑，再和大块炒蛋碰头。鸡蛋吸了椒香，边缘略焦，里面松软。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qix9qfazu79.webp",
-    "cookingSteps": "1. 青辣椒去蒂切斜圈，鸡蛋加少许盐打散。\n2. 空锅中火煸辣椒，炒至表皮起小泡，盛出。\n3. 锅里倒油，蛋液下锅后等底部凝固，翻成大块。\n4. 把辣椒倒回，沿锅边淋生抽，翻炒至鸡蛋熟透。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "快手菜",
-      "下饭菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxye0988fuqux",
-        "name": "青辣椒",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncxye0c4j0e7tz",
-        "name": "食用油",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qj1quxcw7rv",
-    "name": "辣椒炒肉",
-    "category": "家常菜",
-    "description": "辣椒先煸出虎皮，再借肉片炒出的油脂提香。蒜片和蚝油把锅底的鲜汁收进青椒里。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qj1quxcw7rv.webp",
-    "cookingSteps": "1. 青椒去蒂斜切，蒜切片。猪肉肥瘦分开切薄片，瘦肉加料酒和生抽抓匀。\n2. 锅烧热，不放油先煸青椒，表皮微皱后盛出。\n3. 肥肉煸出油，放蒜片炒香，再下瘦肉快速炒散至熟透。\n4. 青椒回锅，加蚝油翻匀，炒至辣椒入味、锅底不积水。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "湘菜",
-      "家常菜",
-      "下饭菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukattlpyeyjz",
-        "name": "猪肉",
-        "amount": "250",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "4",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qj6mof23c00",
-    "name": "花菜炒肉",
-    "category": "家常菜",
-    "description": "花菜掰成带细梗的小朵，花头挂汁，花梗还带一点脆。干辣椒和蒜片在肉油里煸得特别香。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qj6mof23c00.webp",
-    "cookingSteps": "1. 花菜掰小朵，粗梗纵切开。猪肉切薄片，蒜切片，干辣椒剪段。\n2. 花菜入沸水焯约 1 分钟，捞出充分沥干。\n3. 热锅少油炒熟肉片，放蒜片和辣椒段煸香。\n4. 倒入花菜大火翻炒，加生抽和蚝油，沿锅边加少许水焖至花梗熟透，再收干水汽。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "荤素搭配",
-      "下饭菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxydwy2ggcd5u",
-        "name": "花菜",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukattlpyeyjz",
-        "name": "猪肉",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-17",
-        "name": "干辣椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qjb28xl8nhe",
-    "name": "芦笋百合鸡丁",
-    "category": "家常菜",
-    "description": "芦笋脆嫩，鲜百合微甜，鸡丁只用盐和白胡椒调味。百合瓣最后入锅，能保持完整。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjb28xl8nhe.webp",
-    "cookingSteps": "1. 鸡胸切丁，加料酒、盐、白胡椒和淀粉抓匀，放 8 分钟。\n2. 芦笋削去老皮斜切，鲜百合掰瓣洗净。芦笋用沸水焯半分钟沥干。\n3. 热锅放油，摊开鸡丁，翻炒至中心完全熟透。\n4. 放芦笋和百合，沿锅边加一勺水，翻至百合边缘透亮、刚好熟透，加盐调味。",
-    "cookingTime": 25,
-    "difficulty": "medium",
-    "servings": 2,
-    "tags": [
-      "清淡",
-      "高蛋白",
-      "低脂"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-15",
-        "name": "鸡胸肉",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxye1f07i1er8",
-        "name": "芦笋",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxye2lfjs4ghk",
-        "name": "鲜百合",
-        "amount": "100",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukapo8yi6nol",
-        "name": "白胡椒粉",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qjfr4s9unsh",
-    "name": "青椒鱼片",
-    "category": "海鲜",
-    "description": "姜蒜和青椒先煮出一层清辣的底汤，鱼片挂薄浆慢慢滑熟，夹起来嫩而完整。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjfr4s9unsh.webp",
-    "cookingSteps": "1. 鱼片擦干，用少许盐、料酒、半个蛋清和淀粉轻轻抓匀，静置 8 分钟。\n2. 青椒切圈，姜蒜切末。少油炒香姜蒜和一半青椒，加一碗水煮开。\n3. 转微沸，鱼片逐片铺入，等表面定形后再用勺背轻推。\n4. 加入剩下的青椒，煮至鱼片中心不透明、完全熟透，加盐调味。",
-    "cookingTime": 25,
-    "difficulty": "medium",
-    "servings": 2,
-    "tags": [
-      "海鲜",
-      "清淡",
-      "高蛋白"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxye3633e957u",
-        "name": "鱼片",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukanvptd8qh8",
-        "name": "姜蒜",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qjjhq7ky83a",
-    "name": "饺子皮番茄汤",
-    "category": "汤",
-    "description": "剩下的饺子皮撕成小面片，滑溜溜地挂着番茄汤。临出锅淋上蛋花，一碗就有主食和汤。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjjhq7ky83a.webp",
-    "cookingSteps": "1. 番茄切丁，鸡蛋打散，饺子皮逐张切成四片，抖散备用。\n2. 少油炒番茄，加盐压炒出红汁，倒入约 800 毫升水煮开。\n3. 面片分散下锅，边放边轻搅，煮到中心没有白芯。\n4. 转微沸淋入蛋液，煮至蛋花熟透，滴香油、撒葱花。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "汤",
-      "快手菜",
-      "早餐"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxye4go1zwinr",
-        "name": "饺子皮",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-9",
-        "name": "番茄",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-49",
-        "name": "香油",
-        "amount": "少许",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qjoenlv6dik",
-    "name": "鸡胸肉",
-    "category": "家常菜",
-    "description": "把鸡胸顺着厚度片匀，先煎出黑胡椒香，再加一点水焖熟。稍歇一会儿再切，肉汁留得更好。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjoenlv6dik.webp",
-    "cookingSteps": "1. 鸡胸从厚处横片开，整理到约 1.5 厘米厚。\n2. 用料酒、生抽、少许盐和黑胡椒拌匀，腌约 10 分钟。\n3. 平底锅抹油烧热，放入鸡胸，中火每面煎约 2 分钟至上色。\n4. 添 2 勺水，盖盖转小火焖到最厚处熟透。出锅静置 3 分钟后逆纹切片。",
-    "cookingTime": 25,
-    "difficulty": "easy",
-    "servings": 1,
-    "tags": [
-      "高蛋白",
-      "低脂",
-      "健身餐"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-15",
-        "name": "鸡胸肉",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncxydubu1kem6o",
-        "name": "黑胡椒",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "少许",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncxye0c4j0e7tz",
-        "name": "食用油",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qjsqluatgct",
-    "name": "茄盒",
-    "category": "家常菜",
-    "description": "茄子两片相连，夹进一层葱姜肉馅，挂薄糊炸到轻脆。咬开先是酥壳，里面是茄汁和肉香。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjsqluatgct.webp",
-    "cookingSteps": "1. 茄子切成约 1 厘米厚的连刀片，中间一刀保留底部。\n2. 猪肉馅加葱姜末、料酒和盐，沿一个方向搅至发黏，薄薄填入茄片。\n3. 面粉、淀粉和鸡蛋拌匀，逐次加水调成可缓慢流下的面糊。\n4. 茄盒两面挂糊，分批放入约 160℃ 的油中，中火炸至两面金黄。\n5. 切开最厚的一只检查，肉馅完全熟透再捞出沥油，厚的继续小火炸熟。",
-    "cookingTime": 35,
-    "difficulty": "medium",
-    "servings": 3,
-    "tags": [
-      "家常菜",
-      "炸物",
-      "外酥里嫩"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-46",
-        "name": "茄子",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncukavs3w9f6q0",
-        "name": "猪肉馅",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxye4dj19w8os",
-        "name": "面粉",
-        "amount": "80",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "40",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxye6qj6qh02z",
-        "name": "葱姜",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qjy27p5i7sb",
-    "name": "水煮肉片",
-    "category": "家常菜",
-    "description": "豆芽和青菜垫底，嫩肉片上盖着一层辣椒和花椒。热油一浇，麻辣香气就从碗底冒上来。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjy27p5i7sb.webp",
-    "cookingSteps": "1. 里脊逆纹切薄片，加少许盐、蛋清和淀粉抓匀。黄豆芽和青菜分别煮熟，沥水铺碗底。\n2. 干辣椒和花椒用小火焙香，盛出切碎。\n3. 锅里放油，小火炒香豆瓣酱，加约 700 毫升水煮开，再煮 3 分钟。\n4. 转微沸，肉片逐片下锅，定形后轻推，煮到里外熟透，连汤倒进蔬菜碗。\n5. 撒上切碎的辣椒和花椒，淋少量热油。",
-    "cookingTime": 40,
-    "difficulty": "medium",
-    "servings": 3,
-    "tags": [
-      "川菜",
-      "麻辣",
-      "下饭菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxye7g8ro7s8k",
-        "name": "猪里脊肉",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxye7h19mi7vo",
-        "name": "黄豆芽",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxye8qq16mftf",
-        "name": "青菜",
-        "amount": "100",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-29",
-        "name": "豆瓣酱",
-        "amount": "2",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-17",
-        "name": "干辣椒",
-        "amount": "5",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-18",
-        "name": "花椒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "2",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "1",
-        "unit": "个"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qk3vmgz282z",
-    "name": "木耳莴笋炒肉",
-    "category": "家常菜",
-    "description": "莴笋切薄菱形片，和木耳一起搭配滑嫩的肉片。两种脆感，一种清甜，一种爽弹。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qk3vmgz282z.webp",
-    "cookingSteps": "1. 干木耳提前用冷水冷藏泡发，洗净撕朵，煮熟沥干。莴笋去硬皮切菱形片，蒜切末。\n2. 猪肉切薄片，加生抽和淀粉抓匀，腌 5 分钟。\n3. 热油滑炒肉片至熟透后盛出，余油爆香蒜末。\n4. 倒木耳和莴笋快炒，莴笋稍变透时放回肉片，加蚝油炒匀。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "清爽",
-      "荤素搭配"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukattlpyeyjz",
-        "name": "猪肉",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukawahgkllmb",
-        "name": "莴笋",
-        "amount": "1",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "mwncxye8w1ju6y5o",
-        "name": "干木耳",
-        "amount": "10",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qkasjdjxuia",
-    "name": "阳光玫瑰炒鸡蛋",
-    "category": "家常菜",
-    "description": "黄油炒蛋配上对半切开的青葡萄，温热的蛋块里咬得到清甜果汁。蜂蜜和芝麻留到最后点缀。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qkasjdjxuia.webp",
-    "cookingSteps": "1. 葡萄洗净擦干，对半切开。鸡蛋打散，不加咸味调料。\n2. 不粘锅小火化开黄油，倒蛋液，等边缘凝固后从四周向内轻推。\n3. 蛋块熟透时倒入葡萄，翻几下让果肉稍微回温就关火。\n4. 装盘后按甜度淋蜂蜜，撒少许白芝麻。",
-    "cookingTime": 10,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "创意菜",
-      "水果入菜",
-      "快手菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxye96p74xs5n",
-        "name": "阳光玫瑰葡萄",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxyeacga2nxpd",
-        "name": "黄油",
-        "amount": "10",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxyeb1cgixp2f",
-        "name": "蜂蜜",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-7",
-        "name": "白芝麻",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qkgsaig5mdg",
-    "name": "苹果水",
-    "category": "饮品",
-    "description": "带皮苹果慢煮，水里透出浅金色和淡淡的果香。先尝一口，再决定要不要放冰糖。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qkgsaig5mdg.webp",
-    "cookingSteps": "1. 苹果洗净，保留果皮，切开去核后切小块。\n2. 把苹果和 800 毫升清水放入锅中，中火煮开。\n3. 转小火盖盖煮 12 至 15 分钟，煮到果肉边缘变软。\n4. 尝味后酌情放冰糖，搅至化开，关火焖 2 分钟，连果肉一起盛杯。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "饮品",
-      "水果茶",
-      "清甜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxyebp5xy9691",
-        "name": "苹果",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxydxmla3x4jc",
-        "name": "清水",
-        "amount": "800",
-        "unit": "ml"
-      },
-      {
-        "ingredientId": "ing-13",
-        "name": "冰糖",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qkl30b8enyl",
-    "name": "玉米粒炒火腿",
-    "category": "家常菜",
-    "description": "玉米、火腿、胡萝卜和青豆切配得差不多大，一勺就能舀到甜、咸、脆、嫩四种滋味。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qkl30b8enyl.webp",
-    "cookingSteps": "1. 火腿和胡萝卜切成玉米粒大小的丁。\n2. 沸水里先放青豆和胡萝卜，后放玉米，煮熟捞出沥干。\n3. 少油将火腿丁煎至边缘微焦，倒入蔬菜大火翻炒。\n4. 炒散水汽后撒白胡椒，尝过火腿的咸度再补盐。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "快手菜",
-      "色香味俱全"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxyec5gdznoir",
-        "name": "玉米粒",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxyecdtryx5ie",
-        "name": "火腿",
-        "amount": "100",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-26",
-        "name": "胡萝卜",
-        "amount": "半",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "mwncxyed298xwf81",
-        "name": "青豆",
-        "amount": "50",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukapo8yi6nol",
-        "name": "白胡椒粉",
-        "amount": "少许",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd4qkodlgr654h",
-    "name": "炸丸子",
-    "category": "小吃",
-    "description": "葱姜肉馅搅到上劲，炸出一层凹凸酥壳。丸子做成一口大小，外头焦香，里面松软。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qkodlgr654h.webp",
-    "cookingSteps": "1. 猪肉馅加葱姜末、生抽、料酒、少许盐和鸡蛋，顺同一方向搅拌。\n2. 分次加淀粉拌至发黏，用勺子分成直径约 2.5 厘米的丸子。\n3. 油温约 160℃ 时分批沿锅边放入丸子，定形后轻推，翻动着炸至金黄。\n4. 取最大的丸子切开确认中心熟透，未熟则降低火力继续炸，最后捞出沥油。",
-    "cookingTime": 35,
-    "difficulty": "medium",
-    "servings": 4,
-    "tags": [
-      "小吃",
-      "炸物",
-      "家常菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukavs3w9f6q0",
-        "name": "猪肉馅",
-        "amount": "500",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "50",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-19",
-        "name": "葱",
-        "amount": "2",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncxye0c4j0e7tz",
-        "name": "食用油",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fdxen5tkg2",
-    "name": "素三鲜",
-    "category": "素菜",
-    "description": "土豆切薄片，茄子煎软，青椒最后回锅。用蚝油勾薄芡，吃素可换成素蚝油。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fdxen5tkg2.webp",
-    "cookingSteps": "1. 土豆切片、茄子切块、青椒去籽切片，蒜切末。\n2. 生抽、蚝油、淀粉加小半碗清水搅匀。\n3. 土豆片煎熟盛出，再把茄子煎软，放青椒炒至断生。\n4. 加蒜末和土豆片，搅匀料汁后淋入，翻至挂芡，尝味后酌情补盐。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "素菜",
-      "家常",
-      "下饭"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-39",
-        "name": "土豆",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-46",
-        "name": "茄子",
-        "amount": "1",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fetekq485a",
-    "name": "双椒兔丁",
-    "category": "家常菜",
-    "description": "兔肉切小丁，和青红椒炒到大小相仿。鲜椒带脆，泡椒带酸，三种椒香都裹在肉丁上。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fetekq485a.webp",
-    "cookingSteps": "1. 去骨兔肉切约 1.5 厘米的丁，加料酒、1 勺生抽和淀粉腌 10 分钟。\n2. 青红椒切丁，泡椒剁碎，姜蒜切末。\n3. 热油摊开兔丁，中火炒散，加 2 勺水盖盖焖至中心完全熟透。\n4. 推开兔丁，炒香姜蒜和泡椒。加青红椒、余下生抽，炒至断生，按需补盐。",
-    "cookingTime": 30,
-    "difficulty": "medium",
-    "servings": 2,
-    "tags": [
-      "川菜",
-      "香辣",
-      "下饭"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukanti04ow9a",
-        "name": "兔肉",
-        "amount": "350",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-38",
-        "name": "红椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-44",
-        "name": "泡椒",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncukanvptd8qh8",
-        "name": "姜蒜",
-        "amount": "20",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fgzhlxg93y",
-    "name": "青椒土豆焖排骨",
-    "category": "家常菜",
-    "description": "排骨先焖出肉香，土豆吸饱酱汁，鲜青椒最后放。开盖收汁时轻轻晃锅，土豆就不易碎。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fgzhlxg93y.webp",
-    "cookingSteps": "1. 排骨冷水加料酒煮开，撇沫后捞出。土豆削皮切块，青椒去籽切片。\n2. 少油煎香姜片和排骨，加入生抽、老抽翻匀。\n3. 加热水没过排骨，小火盖盖焖约 30 分钟，再放土豆焖 15 分钟。\n4. 排骨和土豆软熟后放青椒，酌情加盐，转中火晃锅收汁。",
-    "cookingTime": 60,
-    "difficulty": "medium",
-    "servings": 3,
-    "tags": [
-      "炖菜",
-      "下饭",
-      "排骨"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukaonjqqdqlv",
-        "name": "猪排骨",
-        "amount": "500",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-39",
-        "name": "土豆",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "2",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-4",
-        "name": "老抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "4",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fhdmt6f8sh",
-    "name": "青椒炒五花肉",
-    "category": "家常菜",
-    "description": "薄切五花肉煸到肥边透明微卷，用煸出的油炒青椒，辣味柔和下来，肉片也多了椒香。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fhdmt6f8sh.webp",
-    "cookingSteps": "1. 五花肉切薄片，青椒切斜段，蒜拍碎。\n2. 平底锅不另加油，铺开五花肉中小火煸熟，倒出多余油脂。\n3. 加蒜和料酒炒香，把肉推到一侧，下青椒压炒到表面微皱。\n4. 加生抽、老抽大火翻匀，尝味后再决定是否加盐。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "下饭",
-      "快手"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-12",
-        "name": "五花肉",
-        "amount": "250",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-4",
-        "name": "老抽",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fipqdyo6oy",
-    "name": "冬瓜虾滑汤",
-    "category": "汤",
-    "description": "冬瓜片煮到边缘透明，虾滑用勺子一颗颗滑入。汤清味鲜，白胡椒只需一点就能提香。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fipqdyo6oy.webp",
-    "cookingSteps": "1. 冬瓜去皮去瓤，切约半厘米厚的片。姜片和 750 毫升水煮开。\n2. 下冬瓜煮约 5 分钟，到边缘变透明。\n3. 勺子沾水，把虾滑分成小团放进微滚的汤里，轻推防粘。\n4. 煮到虾滑浮起且中心完全熟透，冬瓜柔软，加盐和少量白胡椒，撒葱花。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "汤",
-      "清淡",
-      "低脂"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukaoohdj6gig",
-        "name": "冬瓜",
-        "amount": "250",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukao38acynkl",
-        "name": "虾滑",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "3",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "mwncukapo8yi6nol",
-        "name": "白胡椒粉",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fjb1jwbl1y",
-    "name": "莲藕排骨汤",
-    "category": "汤",
-    "description": "粉藕切厚块，和排骨一起慢炖。汤色透着淡淡的粉，藕掰开带丝，肉用筷子一拨就松。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fjb1jwbl1y.webp",
-    "cookingSteps": "1. 排骨冷水煮开，撇掉浮沫，捞出冲净。莲藕削皮，冲净藕孔，切厚块。\n2. 排骨、姜片和约 1.8 升清水入砂锅，煮开后小火炖 30 分钟。\n3. 加入莲藕，重新煮沸后盖盖小火炖约 50 分钟。\n4. 筷子能轻松穿过藕块、排骨肉软熟时加盐，再煮 2 分钟。",
-    "cookingTime": 90,
-    "difficulty": "easy",
-    "servings": 4,
-    "tags": [
-      "汤",
-      "滋补",
-      "家常"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukaonjqqdqlv",
-        "name": "猪排骨",
-        "amount": "500",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukaqysbmcyjg",
-        "name": "莲藕",
-        "amount": "400",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "4",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fldh91xced",
-    "name": "小炒黄牛肉",
-    "category": "家常菜",
-    "description": "牛肉逆纹切薄，和蒜片、小米辣一起大火快炒。青红椒最后下，鲜辣里还能尝到牛肉的甜。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fldh91xced.webp",
-    "cookingSteps": "1. 牛肉逆纹切薄片，用 1 勺生抽、淀粉和 1 勺水抓匀，淋少许油腌 8 分钟。\n2. 青红椒切小段，小米辣切圈，蒜切片。\n3. 锅烧热后加油，把牛肉分批摊开快炒，熟后盛出。\n4. 余油爆香蒜片和小米辣，加青红椒炒至断生，倒回牛肉，加蚝油和余下生抽，尝味后酌情补盐。",
-    "cookingTime": 25,
-    "difficulty": "medium",
-    "servings": 2,
-    "tags": [
-      "牛肉",
-      "香辣",
-      "下饭"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukaq9ql6lxfa",
-        "name": "黄牛肉",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukaq9ab9ipyp",
-        "name": "青红椒",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-61",
-        "name": "小米辣",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "4",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fma5bpespg",
-    "name": "西葫芦牛肉",
-    "category": "家常菜",
-    "description": "西葫芦切成半月片，大火快炒留住清甜。牛肉单独滑熟，最后合锅，盘底就不会积太多水。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fma5bpespg.webp",
-    "cookingSteps": "1. 牛肉逆纹切片，用料酒、1 勺生抽、淀粉和少量水抓匀。\n2. 西葫芦纵切两半再切片，蒜切末。热油炒散牛肉，至熟后盛出。\n3. 余油煸香蒜末，下西葫芦大火翻炒，边缘变透时放回牛肉。\n4. 淋剩余生抽，尝味后酌量加盐，翻匀马上装盘。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "快手",
-      "低脂"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukaqrmkhbuea",
-        "name": "牛肉",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukarr27mou3e",
-        "name": "西葫芦",
-        "amount": "1",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fo8rs30q98",
-    "name": "鲜椒鸡翅",
-    "category": "家常菜",
-    "description": "翅中对半斩开，先煎香再焖熟。鲜椒分两次下，既有焖进肉里的辣，也有刚出锅的清香。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fo8rs30q98.webp",
-    "cookingSteps": "1. 翅中沿两骨之间剖开，拌料酒、1 勺生抽和姜片腌 8 分钟。鲜椒切圈，蒜切末。\n2. 鸡翅沥去腌汁，皮朝下中火煎至两面金黄。\n3. 加蒜末和一半鲜椒炒香，放蚝油、余下生抽和小半碗热水，盖盖焖约 10 分钟。\n4. 确认近骨处完全熟透，开盖收汁，倒入剩余鲜椒，尝味后酌情加盐。",
-    "cookingTime": 35,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "鸡翅",
-      "鲜辣",
-      "家常"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-1",
-        "name": "鸡翅中",
-        "amount": "8",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncukarsgbnww4e",
-        "name": "鲜辣椒",
-        "amount": "4",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "3",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fpxobfs5pw",
-    "name": "金汤板栗鸡肉",
-    "category": "家常菜",
-    "description": "一部分板栗压成泥融进鸡汤，余下的保留整颗。汤汁带着栗子的金黄和甜香，正好拌饭。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fpxobfs5pw.webp",
-    "cookingSteps": "1. 鸡肉切小块，冷水加料酒煮开，撇沫捞出。板栗去壳去内皮。\n2. 少油炒香姜片和鸡块，加生抽、少量老抽炒匀，放板栗。\n3. 加热水没过食材，煮开后盖盖小火炖约 25 分钟，至鸡肉熟透、板栗软糯。\n4. 舀出几颗板栗压成泥，拌回汤里，稍煮至汤色金黄、汤汁浓稠，加盐调味。",
-    "cookingTime": 45,
-    "difficulty": "medium",
-    "servings": 3,
-    "tags": [
-      "板栗",
-      "鸡肉",
-      "暖心"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukas73mh5ytl",
-        "name": "鸡肉",
-        "amount": "400",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukaseeztjx44",
-        "name": "板栗",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "3",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-4",
-        "name": "老抽",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55frmbqw4vn9",
-    "name": "双椒鸡丁",
-    "category": "家常菜",
-    "description": "鸡丁和两色鲜椒切成相近的小方块，蒜片爆香后快炒，鸡肉嫩，椒块清甜爽脆。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55frmbqw4vn9.webp",
-    "cookingSteps": "1. 鸡肉切约 1.5 厘米的丁，加半勺生抽、淀粉和少量水抓匀。\n2. 青红椒去籽切丁，蒜切片。热锅放油，鸡丁分散铺开。\n3. 中大火翻炒至鸡丁中心完全熟透，盛出备用。\n4. 余油炒香蒜片，下青红椒炒至断生，放回鸡丁，加蚝油和余下生抽，尝味后酌量补盐。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "鸡丁",
-      "快手",
-      "下饭"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukas73mh5ytl",
-        "name": "鸡肉",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "1.5",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-38",
-        "name": "红椒",
-        "amount": "1.5",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55ft52kadsup",
-    "name": "荷兰豆炒腊肠",
-    "category": "家常菜",
-    "description": "腊肠斜切成薄片，煸出的油带着咸甜香。荷兰豆先焯再炒，熟透了依然清甜。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55ft52kadsup.webp",
-    "cookingSteps": "1. 腊肠按包装要求蒸熟，稍凉后斜切薄片。荷兰豆掐头去筋。\n2. 荷兰豆放沸水中焯煮至熟，沥干备用。\n3. 锅里放腊肠片，小火煸出少量油，倒入荷兰豆。\n4. 转大火翻匀，淋少量生抽，尝味后再决定是否加盐。",
-    "cookingTime": 30,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "腊肠",
-      "荷兰豆",
-      "快手"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukasn2ui5kbv",
-        "name": "荷兰豆",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukatvce6wqzn",
-        "name": "腊肠",
-        "amount": "2",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fux8tiai1g",
-    "name": "四季豆爆炒肉",
-    "category": "家常菜",
-    "description": "斜切的四季豆比整根更容易挂汁。豆子先煮透，再和肉片、蒜片一起大火收出锅香。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fux8tiai1g.webp",
-    "cookingSteps": "1. 四季豆掐头去筋，斜切小段，沸水煮至少 10 分钟，完全煮透后沥干。\n2. 猪肉切片，蒜切片。热锅加油，放肉片摊开煸炒至熟。\n3. 放蒜片炒香，倒入四季豆大火翻炒。\n4. 淋生抽和蚝油，炒到豆段裹匀酱汁，按需加盐。",
-    "cookingTime": 25,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "四季豆",
-      "家常",
-      "下饭"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-45",
-        "name": "四季豆",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukattlpyeyjz",
-        "name": "猪肉",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fwwof2cbhn",
-    "name": "尖椒炒豆泡",
-    "category": "素菜",
-    "description": "豆泡对半切开，蜂窝状的内里吸满蒜香酱汁。尖椒炒出一点焦边，和松软的豆泡很搭。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fwwof2cbhn.webp",
-    "cookingSteps": "1. 豆泡对半切，尖椒去蒂斜切，蒜拍碎。\n2. 干锅煸到尖椒表皮微皱，先盛出。少油把蒜炒香。\n3. 放豆泡，加生抽、蚝油和小半碗水，盖盖小火焖约 3 分钟。\n4. 尖椒回锅，轻压豆泡让汤汁吸进去，大火收至还有少量汁，酌情加盐。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "豆泡",
-      "素菜",
-      "下饭"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukatgf9lrgvg",
-        "name": "豆泡",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukatpgfguyml",
-        "name": "尖椒",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55fyehcp4dzv",
-    "name": "口蘑炒鸡",
-    "category": "家常菜",
-    "description": "口蘑先煎出焦边，把菌香留在锅里。鸡块炒熟后和口蘑一起收汁，鲜味都挂在表面。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55fyehcp4dzv.webp",
-    "cookingSteps": "1. 鸡肉切小块，用生抽、淀粉和少量水抓匀。口蘑切厚片，蒜切末。\n2. 锅中放少许油，口蘑单层铺开，煎到出水后水分收干、两面上色，盛出。\n3. 补油炒香蒜末，倒入鸡块，翻炒到内部完全熟透。\n4. 口蘑回锅，加蚝油和 1 勺水，大火翻匀，按需补盐。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "口蘑",
-      "鸡肉",
-      "鲜美"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukau7gjtazw6",
-        "name": "口蘑",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukas73mh5ytl",
-        "name": "鸡肉",
-        "amount": "250",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55g0t9o4bcxp",
-    "name": "手撕包菜",
-    "category": "素菜",
-    "description": "手撕的叶片边缘薄，容易炒出焦香。菜梗先入锅，起锅前沿锅边点一点白醋。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55g0t9o4bcxp.webp",
-    "cookingSteps": "1. 包菜洗净沥干，撕成小片，厚梗和叶片分开。蒜切片，干辣椒剪段。\n2. 锅内放油，小火炒香蒜片和干辣椒。\n3. 转大火先炒厚梗，稍软后下叶片，快速翻到叶边微焦、菜叶熟透。\n4. 加入生抽和少量盐，沿锅边淋白醋，翻两下马上出锅。",
-    "cookingTime": 12,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "包菜",
-      "素菜",
-      "快手"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukaugxhawjxe",
-        "name": "包菜",
-        "amount": "400",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-17",
-        "name": "干辣椒",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukau1s6tgst5",
-        "name": "白醋",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55g2oi1ibkn4",
-    "name": "蒸茄子",
-    "category": "素菜",
-    "description": "长茄子蒸到筷子一夹就开，趁热铺上蒜蓉和葱花。蒸出来的茄肉绵软，能吸住整勺酱汁。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55g2oi1ibkn4.webp",
-    "cookingSteps": "1. 茄子去蒂，切成长条，皮朝下排在浅盘里。\n2. 水开上锅，大火蒸约 10 分钟，筷子能轻松穿过就取出，倒掉多余蒸水。\n3. 蒜剁末，少油小火炒香，加生抽、蚝油和 2 勺水煮开，按需补盐。\n4. 热蒜汁均匀淋上茄条，撒葱花。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "素菜",
-      "低油",
-      "蒜香"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-46",
-        "name": "茄子",
-        "amount": "2",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "4",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55g42pnlue5j",
-    "name": "虾滑粉丝煲",
-    "category": "海鲜",
-    "description": "虾滑一颗颗铺在粉丝上，焖的时候鲜味往下渗。粉丝吸足蒜香汤汁，锅底还留一点湿润。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55g42pnlue5j.webp",
-    "cookingSteps": "1. 粉丝按包装泡软，剪短沥水。蒜切末。\n2. 砂锅中少油小火炒香蒜末，倒入约 400 毫升水、生抽和蚝油，煮开。\n3. 用湿勺将虾滑分成小团滑入汤中，煮到表面定形。\n4. 把粉丝铺入汤里，加盖小火焖 3 至 5 分钟，按吸水情况补热水，确认虾滑中心熟透。\n5. 轻轻拌松粉丝，尝味后酌量加盐，撒葱花上桌。",
-    "cookingTime": 25,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "海鲜",
-      "虾滑",
-      "粉丝"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukao38acynkl",
-        "name": "虾滑",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-55",
-        "name": "粉丝",
-        "amount": "100",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "4",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55g5h1tb33xp",
-    "name": "菠菜煮鸡蛋",
-    "category": "汤",
-    "description": "姜丝煮清汤，蛋液淋成柔软的小花，菠菜最后入锅。碗里一半翠绿，一半嫩黄。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55g5h1tb33xp.webp",
-    "cookingSteps": "1. 菠菜去根洗净，沸水焯半分钟，捞出沥水切段。\n2. 鸡蛋打散，姜切细丝。另起锅加约 650 毫升水和姜丝，煮开。\n3. 转小火保持微沸，绕圈淋入蛋液，等蛋花凝固后轻推。\n4. 放菠菜煮至菜叶和鸡蛋都熟透，加盐调味。",
-    "cookingTime": 10,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "汤",
-      "快手",
-      "家常"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukavng88vrfh",
-        "name": "菠菜",
-        "amount": "200",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "2",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55g7vz9y6820",
-    "name": "小炒包菜➕胡萝卜丝➕鸡蛋",
-    "category": "家常菜",
-    "description": "胡萝卜丝先炒出甜味，包菜丝后放，鸡蛋最后回锅。一盘有三种颜色，夹一筷子就能拌饭。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55g7vz9y6820.webp",
-    "cookingSteps": "1. 包菜和胡萝卜切细丝，鸡蛋加少许盐打散。\n2. 油热后下蛋液，炒成大块，熟后盛出。\n3. 锅里补一点油，先把胡萝卜丝炒软，再放包菜丝大火翻到断生。\n4. 鸡蛋回锅，加生抽和少许盐，兜匀后出锅。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "家常菜",
-      "鸡蛋",
-      "快手"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukaugxhawjxe",
-        "name": "包菜",
-        "amount": "250",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-26",
-        "name": "胡萝卜",
-        "amount": "0.5",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55g9uhlvjhr6",
-    "name": "猪肉丸子鲜汤",
-    "category": "汤",
-    "description": "肉馅里分次搅进姜水，做出的丸子鲜嫩多汁。小火汆熟，汤底清亮，葱花一撒就能喝。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55g9uhlvjhr6.webp",
-    "cookingSteps": "1. 姜片拍松，加几勺温水浸泡。肉馅加生抽、料酒和少许盐，沿一个方向搅拌。\n2. 分次拌入 3 勺姜水，再加淀粉搅至肉馅发黏。\n3. 锅里加约 900 毫升水，煮到微沸，湿勺把肉馅分成直径约 2.5 厘米的小丸子下锅。\n4. 保持微沸，撇去浮沫，丸子浮起后继续煮至中心完全熟透。加盐调味，撒葱花。",
-    "cookingTime": 25,
-    "difficulty": "medium",
-    "servings": 3,
-    "tags": [
-      "汤",
-      "肉丸",
-      "暖胃"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukavs3w9f6q0",
-        "name": "猪肉馅",
-        "amount": "250",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "3",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55ga3poq1asq",
-    "name": "炒茄子",
-    "category": "素菜",
-    "description": "茄子切长条，先加少量水焖软，再用蒜末和酱汁翻炒。茄条软糯，锅底也不用留太多油。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55ga3poq1asq.webp",
-    "cookingSteps": "1. 茄子去蒂切粗条，蒜切末。生抽、老抽和蚝油加 2 勺水调匀。\n2. 锅里放少许油，倒茄条翻匀，沿锅边加小半碗水，加盖焖 4 至 5 分钟。\n3. 茄条变软后开盖收干水分，拨到一旁，放蒜末炒香。\n4. 淋入调好的汁翻匀，按需补盐，撒上葱花。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "茄子",
-      "素菜",
-      "下饭"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-46",
-        "name": "茄子",
-        "amount": "2",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "4",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-4",
-        "name": "老抽",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55gctdq6cyz7",
-    "name": "凉拌茄子",
-    "category": "素菜",
-    "description": "茄子蒸熟放凉，顺着纹路撕成长条。蒜末和小米辣贴在茄肉上，香醋和香油一拌就很开胃。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55gctdq6cyz7.webp",
-    "cookingSteps": "1. 茄子去蒂对半剖开，水开后大火蒸约 10 分钟，至筷子能轻松穿透。\n2. 取出稍凉，倒掉蒸水，顺纹撕成长条，轻轻沥去多余水分。\n3. 蒜剁末，小米辣切圈，香菜切段。用生抽、香醋和香油调汁，按需加盐。\n4. 把蒜末、辣椒和料汁拌进茄子，装盘后撒香菜。",
-    "cookingTime": 25,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "凉拌",
-      "茄子",
-      "开胃"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-46",
-        "name": "茄子",
-        "amount": "2",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "4",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-61",
-        "name": "小米辣",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukavbn8x529a",
-        "name": "香醋",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-49",
-        "name": "香油",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukaw24sb37xz",
-        "name": "香菜",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55geqf4bg765",
-    "name": "莴笋拌藕片",
-    "category": "素菜",
-    "description": "白藕切成能透光的薄片，搭配青绿的莴笋。两样分开焯水，拌上蒜香醋汁，各有各的脆。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55geqf4bg765.webp",
-    "cookingSteps": "1. 莴笋削去硬皮切薄菱形片，莲藕去皮切薄片，冲净表面淀粉。\n2. 水开后先焯莴笋至断生，另将藕片煮熟，分别捞出过凉开水，沥干。\n3. 蒜剁末，加生抽、香醋、香油调成汁，按需加少许盐。\n4. 两种菜放进大碗，临上桌前倒入料汁拌匀。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "凉拌",
-      "脆爽",
-      "素菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukawahgkllmb",
-        "name": "莴笋",
-        "amount": "1",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "mwncukaqysbmcyjg",
-        "name": "莲藕",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "3",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukavbn8x529a",
-        "name": "香醋",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-49",
-        "name": "香油",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55gg5z4q3xxz",
-    "name": "菠萝咕噜肉",
-    "category": "家常菜",
-    "description": "里脊炸出薄脆外壳，裹上酸甜鲜亮的番茄汁。菠萝和青红椒最后下锅，果香很足。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55gg5z4q3xxz.webp",
-    "cookingSteps": "1. 里脊切小块，加盐和少许水抓匀，均匀裹淀粉。菠萝、青红椒切块。\n2. 番茄酱、白糖、白醋和 4 勺水搅匀。\n3. 油温约 160℃ 时分批放肉块，炸至金黄且中心熟透，捞出沥油。\n4. 锅留少许油炒青红椒，放菠萝略翻，倒入糖醋汁煮到冒密泡。\n5. 最后放肉块快速翻匀，裹上薄汁立即装盘。",
-    "cookingTime": 35,
-    "difficulty": "medium",
-    "servings": 3,
-    "tags": [
-      "菠萝",
-      "酸甜",
-      "经典"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "ing-24",
-        "name": "猪里脊",
-        "amount": "300",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukawgjtgnv9s",
-        "name": "菠萝",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncukaq9ab9ipyp",
-        "name": "青红椒",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-10",
-        "name": "番茄酱",
-        "amount": "3",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukawy3etaqo8",
-        "name": "白糖",
-        "amount": "2",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukau1s6tgst5",
-        "name": "白醋",
-        "amount": "1.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "3",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
-    "id": "mwnd55gjc7h48yyn",
-    "name": "丝瓜肉片汤",
-    "category": "汤",
-    "description": "丝瓜切滚刀块煮出清甜，肉片薄薄上浆，最后下锅。汤色清爽，丝瓜软嫩又不散。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55gjc7h48yyn.webp",
-    "cookingSteps": "1. 瘦肉逆纹切薄片，加生抽、料酒和淀粉抓匀。丝瓜削皮切滚刀块。\n2. 锅里放少量油，煸香姜片，倒入丝瓜翻炒片刻。\n3. 加约 700 毫升热水，煮到丝瓜边缘变透，转微沸。\n4. 逐片放入瘦肉，稍定形后轻推，煮至肉片中心熟透、丝瓜微软，加盐调味。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "汤",
-      "丝瓜",
-      "清淡"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukb0ojr4aem6",
-        "name": "丝瓜",
-        "amount": "1",
-        "unit": "根"
-      },
-      {
-        "ingredientId": "mwncukb0kss3zf1i",
-        "name": "瘦肉",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-5",
-        "name": "姜",
-        "amount": "3",
-        "unit": "片"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "0.5",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-23",
-        "name": "淀粉",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
       }
     ]
   }
