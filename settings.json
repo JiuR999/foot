@@ -1,7 +1,7 @@
 {
   "primaryColor": "#F9A8D4",
   "backgroundColor": "#FFF5F9",
-  "borderRadius": 16,
+  "borderRadius": 14,
   "shadowStrength": 1,
   "fontFamily": "Noto Sans SC",
   "uiStyle": "puppy",
