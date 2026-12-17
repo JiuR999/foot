@@ -3,7 +3,7 @@
   "backgroundColor": "#FFF5F9",
   "borderRadius": 16,
   "shadowStrength": 1,
-  "fontFamily": "Noto Sans SC",
+  "fontFamily": "\"Noto Serif SC\", serif",
   "uiStyle": "puppy",
   "myNickname": "",
   "taNickname": "",
