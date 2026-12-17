@@ -10,5 +10,15 @@
   "githubRepo": "foot",
   "githubOwner": "JiuR999",
   "aiModel": "glm-4.7-flash",
-  "lastSyncAt": "2026-12-17T14:30:01.631Z"
+  "lastSyncAt": "2026-12-17T14:30:01.631Z",
+  "puppies": {
+    "milk": {
+      "name": "奶糕",
+      "outfit": "plain"
+    },
+    "toast": {
+      "name": "吐司",
+      "outfit": "plain"
+    }
+  }
 }
