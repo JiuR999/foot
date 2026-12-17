@@ -1213,67 +1213,6 @@
     ]
   },
   {
-    "id": "recipe-22",
-    "name": "蒜蓉粉丝蒸虾",
-    "category": "海鲜",
-    "description": "开背虾铺在粉丝上，一半蒜炒香，一半蒜保留辛香。粉丝吸饱虾汁，和虾一起夹着吃。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/recipe-22.webp",
-    "cookingSteps": "1. 粉丝按包装泡软剪短，铺在浅盘，淋 3 勺温水。\n2. 大虾剪须，开背去虾线，摊平后放在粉丝上。\n3. 蒜切末，一半用小火炒到浅金黄，离火拌入另一半蒜末、生抽和蚝油。\n4. 把蒜汁填进虾背，水开上锅蒸约 6 至 8 分钟，至虾肉完全不透明、熟透，撒葱花。",
-    "cookingTime": 25,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "海鲜",
-      "宴客",
-      "蒜香"
-    ],
-    "createdBy": "me",
-    "createdAt": "2024-11-22T12:00:00.000Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": true,
-    "liked": true,
-    "likeCount": 7,
-    "cookCount": 9,
-    "ingredients": [
-      {
-        "ingredientId": "ing-54",
-        "name": "大虾",
-        "amount": "8",
-        "unit": "只"
-      },
-      {
-        "ingredientId": "ing-55",
-        "name": "粉丝",
-        "amount": "1",
-        "unit": "把"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "1",
-        "unit": "头"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-19",
-        "name": "葱",
-        "amount": "1",
-        "unit": "根"
-      }
-    ]
-  },
-  {
     "id": "recipe-23",
     "name": "西红柿蛋汤",
     "category": "汤",
