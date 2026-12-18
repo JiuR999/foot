@@ -10,7 +10,8 @@
     "message": "今天特别想吃你做的可乐鸡翅 ❤️ 下班回来能吃到就好了～",
     "status": "completed",
     "createdAt": "2024-11-28T10:00:00.000Z",
-    "updatedAt": "2024-12-01T19:00:00.000Z"
+    "updatedAt": "2024-12-01T19:00:00.000Z",
+    "fedPup": "milk"
   },
   {
     "id": "order-2",
