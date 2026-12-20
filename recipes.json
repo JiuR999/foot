@@ -419,7 +419,7 @@
     "category": "家常菜",
     "description": "鸡蛋炒成蓬松的大块，让边缘吸一层番茄汁。锅底特意留点酸甜的汤，正好拌饭。",
     "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/recipe-7.webp",
-    "cookingSteps": "1. 番茄切小块，葱白和葱绿分开切。鸡蛋加一小撮盐打散。\n2. 油热后倒入蛋液，等边缘鼓起，用铲子往中间推成大块，刚凝固就盛出。\n3. 余油炒香葱白，倒番茄，加少许盐和糖，中火压炒出汁。\n4. 倒回鸡蛋，轻轻翻到蛋块熟透并沾上汁，撒葱绿出锅。",
+    "cookingSteps": "1. 番茄切小块，葱白和葱绿分开切。鸡蛋加一小撮盐打散。\n2. 油热后倒入蛋液，等边缘鼓起，用铲子往中间推成大块，刚凝固就盛出。\n3. 余油炒番茄，加少许盐和糖，中火压炒出汁。\n4. 倒回鸡蛋，轻轻翻到蛋块熟透并沾上汁，撒一丢丢葱绿出锅。",
     "cookingTime": 10,
     "difficulty": "easy",
     "servings": 2,
@@ -430,7 +430,7 @@
     ],
     "createdBy": "ta",
     "createdAt": "2024-11-07T08:00:00.000Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "updatedAt": "2026-12-20T12:34:52.494Z",
     "favorited": true,
     "liked": true,
     "likeCount": 12,
@@ -439,7 +439,7 @@
       {
         "ingredientId": "ing-9",
         "name": "番茄",
-        "amount": "2",
+        "amount": "1",
         "unit": "个"
       },
       {
@@ -452,7 +452,7 @@
         "ingredientId": "ing-22",
         "name": "糖",
         "amount": "少许",
-        "unit": ""
+        "unit": "搓"
       },
       {
         "ingredientId": "ing-19",
