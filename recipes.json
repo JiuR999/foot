@@ -1632,5 +1632,25 @@
         "unit": "根"
       }
     ]
+  },
+  {
+    "id": "mxvwzzk7kak7lxhs",
+    "name": "木瓜炖奶",
+    "category": "饮品",
+    "description": "",
+    "coverImage": "",
+    "cookingSteps": "",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "servings": 2,
+    "tags": [],
+    "createdBy": "me",
+    "createdAt": "2026-12-20T14:01:45.415Z",
+    "updatedAt": "2026-12-20T14:01:45.416Z",
+    "favorited": false,
+    "liked": false,
+    "likeCount": 0,
+    "cookCount": 0,
+    "ingredients": []
   }
 ]
