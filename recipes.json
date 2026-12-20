@@ -547,7 +547,7 @@
     "createdBy": "ta",
     "createdAt": "2024-11-09T12:00:00.000Z",
     "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": true,
+    "favorited": false,
     "liked": true,
     "likeCount": 6,
     "cookCount": 8,
