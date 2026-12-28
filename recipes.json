@@ -2394,61 +2394,6 @@
     ]
   },
   {
-    "id": "mwnd4qkasjdjxuia",
-    "name": "阳光玫瑰炒鸡蛋",
-    "category": "家常菜",
-    "description": "黄油炒蛋配上对半切开的青葡萄，温热的蛋块里咬得到清甜果汁。蜂蜜和芝麻留到最后点缀。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qkasjdjxuia.webp",
-    "cookingSteps": "1. 葡萄洗净擦干，对半切开。鸡蛋打散，不加咸味调料。\n2. 不粘锅小火化开黄油，倒蛋液，等边缘凝固后从四周向内轻推。\n3. 蛋块熟透时倒入葡萄，翻几下让果肉稍微回温就关火。\n4. 装盘后按甜度淋蜂蜜，撒少许白芝麻。",
-    "cookingTime": 10,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "创意菜",
-      "水果入菜",
-      "快手菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxye96p74xs5n",
-        "name": "阳光玫瑰葡萄",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncxyeacga2nxpd",
-        "name": "黄油",
-        "amount": "10",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "mwncxyeb1cgixp2f",
-        "name": "蜂蜜",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-7",
-        "name": "白芝麻",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
     "id": "mwnd4qkgsaig5mdg",
     "name": "苹果水",
     "category": "饮品",
