@@ -1702,7 +1702,7 @@
     "id": "mwnd4qip8cgwkfaw",
     "name": "醪糟汤圆",
     "category": "甜品",
-    "description": "糯米汤圆软软糯糯，醪糟的米粒和细蛋花浮在甜汤里。醪糟最后放，米香更明显。",
+    "description": "少汤圆!",
     "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qip8cgwkfaw.webp",
     "cookingSteps": "1. 500 毫升水煮开，速冻汤圆直接下锅，用勺背轻推防粘。\n2. 转中火保持微沸，按包装时间煮至汤圆浮起且内馅热透。\n3. 放醪糟轻轻拨散，尝味后酌情加糖。\n4. 汤重新微滚时淋打散的鸡蛋，蛋花凝固熟透就关火。",
     "cookingTime": 15,
@@ -1715,7 +1715,7 @@
     ],
     "createdBy": "me",
     "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "updatedAt": "2026-12-28T16:58:42.984Z",
     "favorited": false,
     "liked": false,
     "likeCount": 0,
@@ -1737,7 +1737,7 @@
         "ingredientId": "mwncukawy3etaqo8",
         "name": "白糖",
         "amount": "适量",
-        "unit": ""
+        "unit": "1"
       },
       {
         "ingredientId": "ing-34",
