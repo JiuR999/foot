@@ -1876,67 +1876,6 @@
     ]
   },
   {
-    "id": "mwnd4qj1quxcw7rv",
-    "name": "辣椒炒肉",
-    "category": "家常菜",
-    "description": "辣椒先煸出虎皮，再借肉片炒出的油脂提香。蒜片和蚝油把锅底的鲜汁收进青椒里。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qj1quxcw7rv.webp",
-    "cookingSteps": "1. 青椒去蒂斜切，蒜切片。猪肉肥瘦分开切薄片，瘦肉加料酒和生抽抓匀。\n2. 锅烧热，不放油先煸青椒，表皮微皱后盛出。\n3. 肥肉煸出油，放蒜片炒香，再下瘦肉快速炒散至熟透。\n4. 青椒回锅，加蚝油翻匀，炒至辣椒入味、锅底不积水。",
-    "cookingTime": 20,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "湘菜",
-      "家常菜",
-      "下饭菜"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncukattlpyeyjz",
-        "name": "猪肉",
-        "amount": "250",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-47",
-        "name": "青椒",
-        "amount": "3",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-20",
-        "name": "蒜",
-        "amount": "4",
-        "unit": "瓣"
-      },
-      {
-        "ingredientId": "ing-3",
-        "name": "生抽",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-41",
-        "name": "蚝油",
-        "amount": "1",
-        "unit": "勺"
-      },
-      {
-        "ingredientId": "ing-6",
-        "name": "料酒",
-        "amount": "1",
-        "unit": "勺"
-      }
-    ]
-  },
-  {
     "id": "mwnd4qj6mof23c00",
     "name": "花菜炒肉",
     "category": "家常菜",
