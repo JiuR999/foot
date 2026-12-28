@@ -1533,7 +1533,7 @@
     "createdBy": "me",
     "createdAt": "2024-11-22T12:00:00.000Z",
     "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": true,
+    "favorited": false,
     "liked": true,
     "likeCount": 7,
     "cookCount": 9,
