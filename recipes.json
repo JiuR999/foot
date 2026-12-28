@@ -4525,5 +4525,25 @@
         "unit": ""
       }
     ]
+  },
+  {
+    "id": "my7i9tdjcjnk7tv7",
+    "name": "西葫芦虾仁胡萝卜炒饭",
+    "category": "家常菜",
+    "description": "",
+    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/my7i6dutwsi3gofy-1000357107.jpg",
+    "cookingSteps": "1.虾仁炒变色\n2.胡萝卜，西葫芦炒变色\n3.加盐调味\n4.放入米饭🍚",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "servings": 2,
+    "tags": [],
+    "createdBy": "me",
+    "createdAt": "2026-12-28T16:42:43.831Z",
+    "updatedAt": "2026-12-28T16:42:43.831Z",
+    "favorited": false,
+    "liked": false,
+    "likeCount": 0,
+    "cookCount": 0,
+    "ingredients": []
   }
 ]
