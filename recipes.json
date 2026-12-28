@@ -1755,9 +1755,9 @@
   },
   {
     "id": "mwnd4qis6tk20r0b",
-    "name": "炒猪肝",
+    "name": "肝腰合炒",
     "category": "家常菜",
-    "description": "猪肝切成厚薄一致的薄片，搭配微甜的洋葱和青椒。先炒配菜再炒肝片，配菜能保留脆口。",
+    "description": "嫩嫩的，颜色浅浅的。",
     "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qis6tk20r0b.webp",
     "cookingSteps": "1. 青椒和洋葱切片，姜蒜切末。另用生肉砧板将猪肝切成约 2 至 3 毫米的薄片。\n2. 猪肝加料酒、生抽、淀粉拌匀。热锅放油，把洋葱和青椒炒至断生，盛出。\n3. 锅中补油，炒香姜蒜，肝片分批摊开，持续加热并翻炒至少 5 分钟，较厚的适当延长，确保中心熟透。\n4. 倒回青椒和洋葱，加少许盐翻匀，用干净的盘子盛出。",
     "cookingTime": 25,
@@ -1770,7 +1770,7 @@
     ],
     "createdBy": "me",
     "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "updatedAt": "2026-12-28T16:48:59.353Z",
     "favorited": false,
     "liked": false,
     "likeCount": 0,
@@ -1798,7 +1798,7 @@
         "ingredientId": "mwncukanvptd8qh8",
         "name": "姜蒜",
         "amount": "适量",
-        "unit": ""
+        "unit": "个"
       },
       {
         "ingredientId": "ing-6",
