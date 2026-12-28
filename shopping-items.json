@@ -35,7 +35,7 @@
     "ingredientName": "生抽",
     "totalAmount": "2",
     "unit": "勺",
-    "checked": true,
+    "checked": false,
     "orderIds": [
       "mwokbpfsb9owe94h",
       "mwoprokzu8naiea8"
@@ -46,7 +46,7 @@
     "ingredientName": "蚝油",
     "totalAmount": "1",
     "unit": "勺",
-    "checked": true,
+    "checked": false,
     "orderIds": [
       "mwokbpfsb9owe94h"
     ]
