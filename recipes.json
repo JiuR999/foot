@@ -3730,7 +3730,7 @@
   },
   {
     "id": "mwnd55g9uhlvjhr6",
-    "name": "猪肉丸子鲜汤",
+    "name": "肉丸子鲜汤",
     "category": "汤",
     "description": "肉馅里分次搅进姜水，做出的丸子鲜嫩多汁。小火汆熟，汤底清亮，葱花一撒就能喝。",
     "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd55g9uhlvjhr6.webp",
@@ -3745,7 +3745,7 @@
     ],
     "createdBy": "me",
     "createdAt": "2026-11-19T09:44:02.233Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
+    "updatedAt": "2026-12-28T16:57:42.109Z",
     "favorited": false,
     "liked": false,
     "likeCount": 0,
@@ -3785,13 +3785,13 @@
         "ingredientId": "mwncukapfcnq3qhc",
         "name": "葱花",
         "amount": "适量",
-        "unit": ""
+        "unit": "0"
       },
       {
         "ingredientId": "mwncukamvg8vmei6",
         "name": "盐",
         "amount": "适量",
-        "unit": ""
+        "unit": "1"
       }
     ]
   },
