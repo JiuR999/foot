@@ -2065,67 +2065,6 @@
     ]
   },
   {
-    "id": "mwnd4qjjhq7ky83a",
-    "name": "饺子皮番茄汤",
-    "category": "汤",
-    "description": "剩下的饺子皮撕成小面片，滑溜溜地挂着番茄汤。临出锅淋上蛋花，一碗就有主食和汤。",
-    "coverImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjjhq7ky83a.webp",
-    "cookingSteps": "1. 番茄切丁，鸡蛋打散，饺子皮逐张切成四片，抖散备用。\n2. 少油炒番茄，加盐压炒出红汁，倒入约 800 毫升水煮开。\n3. 面片分散下锅，边放边轻搅，煮到中心没有白芯。\n4. 转微沸淋入蛋液，煮至蛋花熟透，滴香油、撒葱花。",
-    "cookingTime": 15,
-    "difficulty": "easy",
-    "servings": 2,
-    "tags": [
-      "汤",
-      "快手菜",
-      "早餐"
-    ],
-    "createdBy": "me",
-    "createdAt": "2026-11-19T09:43:42.906Z",
-    "updatedAt": "2026-12-15T12:20:27.702Z",
-    "favorited": false,
-    "liked": false,
-    "likeCount": 0,
-    "cookCount": 0,
-    "ingredients": [
-      {
-        "ingredientId": "mwncxye4go1zwinr",
-        "name": "饺子皮",
-        "amount": "150",
-        "unit": "g"
-      },
-      {
-        "ingredientId": "ing-9",
-        "name": "番茄",
-        "amount": "2",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "ing-34",
-        "name": "鸡蛋",
-        "amount": "1",
-        "unit": "个"
-      },
-      {
-        "ingredientId": "mwncukapfcnq3qhc",
-        "name": "葱花",
-        "amount": "适量",
-        "unit": ""
-      },
-      {
-        "ingredientId": "ing-49",
-        "name": "香油",
-        "amount": "少许",
-        "unit": ""
-      },
-      {
-        "ingredientId": "mwncukamvg8vmei6",
-        "name": "盐",
-        "amount": "适量",
-        "unit": ""
-      }
-    ]
-  },
-  {
     "id": "mwnd4qjoenlv6dik",
     "name": "鸡胸肉",
     "category": "家常菜",
