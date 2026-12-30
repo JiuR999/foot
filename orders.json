@@ -74,9 +74,9 @@
     "to": "ta",
     "expectedDate": "2026-12-31",
     "message": "",
-    "status": "shopping",
+    "status": "purchased",
     "createdAt": "2026-12-30T07:24:29.496Z",
-    "updatedAt": "2026-12-30T07:26:07.960Z"
+    "updatedAt": "2026-12-30T07:26:12.218Z"
   },
   {
     "id": "my9t81ed7jl6xe90",
@@ -87,8 +87,8 @@
     "to": "ta",
     "expectedDate": "2026-12-31",
     "message": "",
-    "status": "shopping",
+    "status": "purchased",
     "createdAt": "2026-12-30T07:24:49.045Z",
-    "updatedAt": "2026-12-30T07:26:06.560Z"
+    "updatedAt": "2026-12-30T07:26:10.065Z"
   }
 ]
