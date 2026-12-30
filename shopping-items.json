@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "id": "shop-[\"ing-34\",\"个\",null]",
+    "ingredientName": "鸡蛋",
+    "totalAmount": "3",
+    "unit": "个",
+    "checked": false,
+    "orderIds": [
+      "my9t7mbce9kq48lx"
+    ]
+  },
+  {
+    "id": "shop-[\"mwncxye0988fuqux\",\"个\",null]",
+    "ingredientName": "青辣椒",
+    "totalAmount": "3",
+    "unit": "个",
+    "checked": false,
+    "orderIds": [
+      "my9t7mbce9kq48lx"
+    ]
+  },
+  {
+    "id": "shop-[\"mwncukamvg8vmei6\",\"\",\"适量\"]",
+    "ingredientName": "盐",
+    "totalAmount": "适量",
+    "unit": "",
+    "checked": false,
+    "orderIds": [
+      "my9t7mbce9kq48lx"
+    ]
+  },
+  {
+    "id": "shop-[\"ing-3\",\"勺\",null]",
+    "ingredientName": "生抽",
+    "totalAmount": "1",
+    "unit": "勺",
+    "checked": false,
+    "orderIds": [
+      "my9t7mbce9kq48lx"
+    ]
+  },
+  {
+    "id": "shop-[\"mwncxye0c4j0e7tz\",\"\",\"适量\"]",
+    "ingredientName": "食用油",
+    "totalAmount": "适量",
+    "unit": "",
+    "checked": false,
+    "orderIds": [
+      "my9t7mbce9kq48lx"
+    ]
+  }
+]
