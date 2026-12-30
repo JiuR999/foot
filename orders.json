@@ -64,5 +64,18 @@
     "status": "cancelled",
     "createdAt": "2026-12-28T17:45:27.674Z",
     "updatedAt": "2026-12-29T16:09:30.744Z"
+  },
+  {
+    "id": "my9t7mbce9kq48lx",
+    "recipeId": "mwnd4qix9qfazu79",
+    "recipeName": "辣椒炒鸡蛋",
+    "recipeImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qix9qfazu79.webp",
+    "from": "me",
+    "to": "ta",
+    "expectedDate": "2026-12-31",
+    "message": "",
+    "status": "pending",
+    "createdAt": "2026-12-30T07:24:29.496Z",
+    "updatedAt": "2026-12-30T07:24:29.496Z"
   }
 ]
