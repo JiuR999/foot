@@ -77,5 +77,18 @@
     "status": "pending",
     "createdAt": "2026-12-30T07:24:29.496Z",
     "updatedAt": "2026-12-30T07:24:29.496Z"
+  },
+  {
+    "id": "my9t81ed7jl6xe90",
+    "recipeId": "mwnd4qjoenlv6dik",
+    "recipeName": "鸡胸肉",
+    "recipeImage": "https://raw.githubusercontent.com/JiuR999/foot/main/images/supper-v1/mwnd4qjoenlv6dik.webp",
+    "from": "me",
+    "to": "ta",
+    "expectedDate": "2026-12-31",
+    "message": "",
+    "status": "pending",
+    "createdAt": "2026-12-30T07:24:49.045Z",
+    "updatedAt": "2026-12-30T07:24:49.045Z"
   }
 ]
