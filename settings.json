@@ -4,11 +4,12 @@
   "borderRadius": 22,
   "shadowStrength": 1,
   "fontFamily": "\"Noto Serif SC\", serif",
-  "uiStyle": "puppy",
+  "uiStyle": "liquid-glass",
   "myNickname": "美食家",
   "taNickname": "",
   "githubRepo": "foot",
   "githubOwner": "JiuR999",
+  "lastSyncAt": null,
   "aiModel": "glm-4.7-flash",
   "puppies": {
     "milk": {
