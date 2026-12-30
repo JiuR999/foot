@@ -76,7 +76,7 @@
     "ingredientName": "黑胡椒",
     "totalAmount": "适量",
     "unit": "",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t81ed7jl6xe90"
     ]
@@ -86,7 +86,7 @@
     "ingredientName": "盐",
     "totalAmount": "少许",
     "unit": "",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t81ed7jl6xe90"
     ]
