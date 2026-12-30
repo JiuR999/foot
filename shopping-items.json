@@ -14,7 +14,7 @@
     "ingredientName": "鸡蛋",
     "totalAmount": "3",
     "unit": "个",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t7mbce9kq48lx"
     ]
@@ -24,7 +24,7 @@
     "ingredientName": "盐",
     "totalAmount": "适量",
     "unit": "",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t7mbce9kq48lx"
     ]
