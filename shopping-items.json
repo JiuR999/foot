@@ -34,7 +34,7 @@
     "ingredientName": "生抽",
     "totalAmount": "2",
     "unit": "勺",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t7mbce9kq48lx",
       "my9t81ed7jl6xe90"
@@ -45,7 +45,7 @@
     "ingredientName": "食用油",
     "totalAmount": "适量",
     "unit": "",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t7mbce9kq48lx",
       "my9t81ed7jl6xe90"
@@ -56,7 +56,7 @@
     "ingredientName": "鸡胸肉",
     "totalAmount": "200",
     "unit": "g",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t81ed7jl6xe90"
     ]
@@ -66,7 +66,7 @@
     "ingredientName": "料酒",
     "totalAmount": "1",
     "unit": "勺",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t81ed7jl6xe90"
     ]
@@ -76,7 +76,7 @@
     "ingredientName": "黑胡椒",
     "totalAmount": "适量",
     "unit": "",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t81ed7jl6xe90"
     ]
@@ -86,7 +86,7 @@
     "ingredientName": "盐",
     "totalAmount": "少许",
     "unit": "",
-    "checked": false,
+    "checked": true,
     "orderIds": [
       "my9t81ed7jl6xe90"
     ]
