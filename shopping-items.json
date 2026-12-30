@@ -56,7 +56,7 @@
     "ingredientName": "鸡胸肉",
     "totalAmount": "200",
     "unit": "g",
-    "checked": true,
+    "checked": false,
     "orderIds": [
       "my9t81ed7jl6xe90"
     ]
